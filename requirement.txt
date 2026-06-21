@@ -1,0 +1,9 @@
+# No external packages required
+
+# Built-in Python modules used:
+
+# json
+
+# If you want version specification:
+
+python>=3.8

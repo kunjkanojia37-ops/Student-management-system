@@ -55,7 +55,7 @@ Create a file named `result_status.py`
 
 ```python
 def calulated_marks(marks):
-    if marks >= 33:
+    if marks >= 135:
         return "PASS"
     return "FAIL"
 ```
@@ -89,9 +89,9 @@ Example:
 
 ```json
 {
-    "kunj": 85,
-    "rahul": 72,
-    "aman": 25
+    "kunj": 450,
+    "rahul": 302,
+    "aman": 255
 }
 ```
 
@@ -109,7 +109,7 @@ Example:
 
 please enter your choose: 2
 please enter student name : kunj
-Please enter student marks:85
+Please enter student marks:305
 
 Added/Updated student 'kunj' with 85 marks.
 ```
@@ -127,4 +127,4 @@ Added/Updated student 'kunj' with 85 marks.
 
 Kunj Kanojia
 
-Python Developer | Data Analytics Enthusiast | AI Learner
+

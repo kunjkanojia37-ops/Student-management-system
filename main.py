@@ -47,7 +47,7 @@ def search_student():
 def add_student():
  name= input("please enter student name : ").lower()
 
- marks = int(input("Please enter student marks:"))
+ marks = int(input("Please enter student total marks in subjects :"))
  if name in student:
   print(f"Student '{name}' already exists. Updating marks...")  
 
@@ -61,7 +61,7 @@ def view_all_student():
   else:
     print("\n-- student list --")
     for name,marks in student.items():
-      print(f"Name: {name.capitalize()}  |  Marks: {marks}")
+      print(f"Name: {name.capitalize()}  | Total Marks: {marks}")
     print("--------------------------")
 
 # updating student right  marks in dictionany
@@ -70,7 +70,7 @@ def updating_existing_marks():
   if name not in student:
     print(f"No student named '{name}' found.")
   else:
-    new_marks = int(input("Enter marks of the student: "))
+    new_marks = int(input("Enter Total marks of the student: "))
     student[name] = new_marks
     print(f"updating marks for '{name}' to {new_marks}")
   
